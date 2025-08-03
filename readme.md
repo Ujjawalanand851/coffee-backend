@@ -1,0 +1,3 @@
+# chai aur backend series 
+this is a youtube series on backend 
+-[model link](https://www.youtube.com/redirect?event=video_description&redir_token=QUFFLUhqa1p5NnU5WUdDU0hkWF93R0VJQ01KZXgwZGJHd3xBQ3Jtc0tsR3V4QkJRRUdDUi1zMGE1TDNuZ2tzUElDY0w0MlpEeXN3WjlpVHd2MG1aTElCR0luOHVlcnlHa05PdjNwVDlxN21kcjkyVTFRWm5hdHFOanZWSVRpbHBZQVd6SWk3THRjVlFOMmxXNE0tS3JsTlJ3RQ&q=https%3A%2F%2Fapp.eraser.io%2Fworkspace%2FYtPqZ1VogxGy1jzIDkzj%3Forigin%3Dshare&v=9B4CvtzXRpc)
